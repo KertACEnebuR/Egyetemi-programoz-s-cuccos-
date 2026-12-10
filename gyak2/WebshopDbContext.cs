@@ -27,6 +27,10 @@ namespace Lab_Gyak.Data
                     .UseSqlServer(@"Server=(localdb)\MSSQLLocalDB;Database=Webshopdb;Integrated Security=True;MultipleActiveResultSets=true"
                                  )
                     .UseLazyLoadingProxies();
+
+                //var dbPath = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Movies.mdf");
+                //var con = $@"Server=(localdb)\MSSQLLocalDB;AttachDbFilename={dbPath};Database=Movies;Integrated Security=True;MultipleActiveResultSets=true";
+                //optionsBuilder.UseSqlServer(con);
             }
         }
 

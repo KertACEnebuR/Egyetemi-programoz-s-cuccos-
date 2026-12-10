@@ -16,6 +16,11 @@ namespace Lab_Gyak
             Console.WriteLine();
             var q2 = logic.GetBestProduct();
             Console.WriteLine(String.Join("\n", q2));
+
+            //MovieManager movieManager = new MovieManager(new MovieRepository());
+            //movieManager.ReadFile("Data\\Saves\\Movies.json");
+
+            //Console.WriteLine(string.Join("\n", movieManager.GetMovies()));
         }
     }
 }
